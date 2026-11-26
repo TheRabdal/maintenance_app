@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "orientation": "orthogonal",
+  "width": 4,
+  "height": 4,
+  "tilewidth": 16,
+  "tileheight": 16,
+  "tilesets": [
+    {
+      "firstgid": 1,
+      "name": "grass",
+      "tilewidth": 16,
+      "tileheight": 16,
+      "image": "grass.png",
+      "imagewidth": 16,
+      "imageheight": 16
+    }
+  ],
+  "layers": [
+    {
+      "type": "tilelayer",
+      "name": "Ground",
+      "width": 4,
+      "height": 4,
+      "visible": true,
+      "offsetx": 0,
+      "offsety": 0,
+      "data": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+    }
+  ]
+}
